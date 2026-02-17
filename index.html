@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      SWED Initiative — Building Climate-Resilient Systems for Nigeria's Future
+    </title>
+    <meta
+      name="description"
+      content="SWED Initiative operates at the intersection of water systems, ESG integration, climate risk management, and sustainable finance to build climate-resilient infrastructure across Nigeria."
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <!-- ==========================================
+       NAVIGATION
+       ========================================== -->
+    <nav class="nav" id="mainNav">
+      <div class="container">
+        <a href="#" class="nav__brand"><img src="images/logo.png" alt="SWED Initiative" class="nav__logo"></a>
+        <ul class="nav__links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#what-we-do">What We Do</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#governance">Governance</a></li>
+          <li>
+            <a href="#contact" class="btn btn-primary nav__cta"
+              >Partner With Us</a
+            >
+          </li>
+        </ul>
+        <button
+          class="nav__mobile-toggle"
+          id="navToggle"
+          aria-label="Toggle navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ==========================================
+       SECTION 01 — HERO
+       ========================================== -->
+    <section class="hero" id="hero">
+      <div class="hero__content">
+        <span class="hero__label reveal"
+          >Sustainable Development Institution</span
+        >
+        <h1 class="reveal reveal-delay-1">
+          Building Climate-Resilient Systems for Nigeria's Future
+        </h1>
+        <p class="hero__text reveal reveal-delay-2">
+          SWED Initiative operates at the intersection of water systems, ESG
+          integration, climate risk management, and sustainable finance —
+          delivering integrated solutions for communities, governments, and
+          institutions across Nigeria.
+        </p>
+        <div class="btn-group reveal reveal-delay-3">
+          <a href="#contact" class="btn btn-primary">Partner With Us</a>
+          <a href="#donate" class="btn btn-secondary">Donate</a>
+        </div>
+      </div>
+      <div class="hero__image">
+        <img
+          src="images/hero.png"
+          alt="Aerial view of water infrastructure in Nigeria"
+          loading="eager"
+        />
+      </div>
+    </section>
+
+    <!-- ==========================================
+       SECTION 02 — INSTITUTIONAL STATEMENT
+       ========================================== -->
+    <section class="statement" id="about">
+      <div class="statement__quote reveal">
+        Sustainable development cannot be solved through isolated interventions.
+      </div>
+      <p class="statement__body reveal reveal-delay-1">
+        At SWED Initiative, we integrate policy frameworks, financial
+        mechanisms, governance systems, and grassroots action to create lasting
+        impact. Our approach bridges the gap between national-level climate
+        strategy and community-level implementation — ensuring that development
+        solutions are not only designed but delivered at scale.
+      </p>
+    </section>
+
+    <!-- ==========================================
+       SECTION 03 — WHAT WE DO
+       ========================================== -->
+    <section class="what-we-do" id="what-we-do">
+      <div class="container">
+        <div class="what-we-do__nav reveal">
+          <p class="what-we-do__label">Our Focus Areas</p>
+          <ul class="what-we-do__nav-list">
+            <li class="what-we-do__nav-item active" data-panel="water">
+              Water Systems
+            </li>
+            <li class="what-we-do__nav-item" data-panel="environment">
+              Environmental Governance
+            </li>
+            <li class="what-we-do__nav-item" data-panel="climate">
+              Climate Resilience
+            </li>
+            <li class="what-we-do__nav-item" data-panel="esg">ESG Advisory</li>
+            <li class="what-we-do__nav-item" data-panel="finance">
+              Sustainable Finance
+            </li>
+            <li class="what-we-do__nav-item" data-panel="insurance">
+              Climate Insurance
+            </li>
+          </ul>
+
+          <!-- Mobile accordion content (hidden on desktop) -->
+          <div
+            class="what-we-do__accordion-content active"
+            data-accordion="water"
+          >
+            <img
+              src="images/water.png"
+              alt=""
+              class="what-we-do__panel-image"
+            />
+            <p class="what-we-do__panel-text">
+              Designing and implementing resilient water supply systems,
+              sanitation frameworks, and community-managed water infrastructure
+              across vulnerable Nigerian communities.
+            </p>
+          </div>
+          <div
+            class="what-we-do__accordion-content"
+            data-accordion="environment"
+          >
+            <img
+              src="images/environment.png"
+              alt=""
+              class="what-we-do__panel-image"
+            />
+            <p class="what-we-do__panel-text">
+              Strengthening environmental governance through policy advocacy,
+              regulatory compliance support, and institutional capacity building
+              for sustainable natural resource management.
+            </p>
+          </div>
+          <div class="what-we-do__accordion-content" data-accordion="climate">
+            <img
+              src="images/climate.png"
+              alt=""
+              class="what-we-do__panel-image"
+            />
+            <p class="what-we-do__panel-text">
+              Building climate-adaptive systems that protect communities from
+              environmental shocks through early warning solutions, resilience
+              planning, and ecosystem-based adaptation strategies.
+            </p>
+          </div>
+          <div class="what-we-do__accordion-content" data-accordion="esg">
+            <img src="images/esg.png" alt="" class="what-we-do__panel-image" />
+            <p class="what-we-do__panel-text">
+              Providing ESG advisory services to organizations seeking to align
+              operations with environmental, social, and governance standards —
+              bridging sustainability and business performance.
+            </p>
+          </div>
+          <div class="what-we-do__accordion-content" data-accordion="finance">
+            <img
+              src="images/finance.png"
+              alt=""
+              class="what-we-do__panel-image"
+            />
+            <p class="what-we-do__panel-text">
+              Mobilizing and structuring climate finance, green bonds, and
+              impact investment mechanisms to fund sustainable development
+              projects across Nigeria's most vulnerable regions.
+            </p>
+          </div>
+          <div class="what-we-do__accordion-content" data-accordion="insurance">
+            <img
+              src="images/insurance.png"
+              alt=""
+              class="what-we-do__panel-image"
+            />
+            <p class="what-we-do__panel-text">
+              Developing and deploying climate risk insurance products that
+              protect communities and assets from climate-related losses —
+              creating financial safety nets for vulnerable populations.
+            </p>
+          </div>
+        </div>
+
+        <div class="what-we-do__content reveal reveal-delay-1">
+          <!-- Desktop panels -->
+          <div class="what-we-do__panel active" data-panel-content="water">
+            <img
+              src="images/water.png"
+              alt="Community water infrastructure"
+              class="what-we-do__panel-image"
+            />
+            <h3 class="what-we-do__panel-title">Water Systems</h3>
+            <p class="what-we-do__panel-text">
+              Designing and implementing resilient water supply systems,
+              sanitation frameworks, and community-managed water infrastructure
+              across vulnerable Nigerian communities. Our programs integrate
+              technology-driven solutions with participatory governance to
+              ensure long-term sustainability and community ownership of water
+              resources.
+            </p>
+          </div>
+
+          <div class="what-we-do__panel" data-panel-content="environment">
+            <img
+              src="images/environment.png"
+              alt="Environmental conservation"
+              class="what-we-do__panel-image"
+            />
+            <h3 class="what-we-do__panel-title">Environmental Governance</h3>
+            <p class="what-we-do__panel-text">
+              Strengthening environmental governance through policy advocacy,
+              regulatory compliance support, and institutional capacity building
+              for sustainable natural resource management. We work with
+              governments and institutions to embed environmental safeguards
+              into policy frameworks and development planning.
+            </p>
+          </div>
+
+          <div class="what-we-do__panel" data-panel-content="climate">
+            <img
+              src="images/climate.png"
+              alt="Climate resilience"
+              class="what-we-do__panel-image"
+            />
+            <h3 class="what-we-do__panel-title">Climate Resilience</h3>
+            <p class="what-we-do__panel-text">
+              Building climate-adaptive systems that protect communities from
+              environmental shocks through early warning solutions, resilience
+              planning, and ecosystem-based adaptation strategies. Our work
+              addresses both immediate climate risks and long-term systemic
+              vulnerabilities across Nigeria's most exposed regions.
+            </p>
+          </div>
+
+          <div class="what-we-do__panel" data-panel-content="esg">
+            <img
+              src="images/esg.png"
+              alt="ESG advisory meeting"
+              class="what-we-do__panel-image"
+            />
+            <h3 class="what-we-do__panel-title">ESG Advisory</h3>
+            <p class="what-we-do__panel-text">
+              Providing ESG advisory services to organizations seeking to align
+              operations with environmental, social, and governance standards —
+              bridging sustainability and business performance. We support
+              corporates and development institutions in designing ESG
+              strategies, conducting impact assessments, and achieving
+              compliance.
+            </p>
+          </div>
+
+          <div class="what-we-do__panel" data-panel-content="finance">
+            <img
+              src="images/finance.png"
+              alt="Sustainable finance"
+              class="what-we-do__panel-image"
+            />
+            <h3 class="what-we-do__panel-title">Sustainable Finance</h3>
+            <p class="what-we-do__panel-text">
+              Mobilizing and structuring climate finance, green bonds, and
+              impact investment mechanisms to fund sustainable development
+              projects across Nigeria's most vulnerable regions. We connect
+              institutional capital with on-the-ground development needs through
+              innovative financial instruments.
+            </p>
+          </div>
+
+          <div class="what-we-do__panel" data-panel-content="insurance">
+            <img
+              src="images/insurance.png"
+              alt="Climate risk monitoring"
+              class="what-we-do__panel-image"
+            />
+            <h3 class="what-we-do__panel-title">Climate Insurance</h3>
+            <p class="what-we-do__panel-text">
+              Developing and deploying climate risk insurance products that
+              protect communities and assets from climate-related losses —
+              creating financial safety nets for vulnerable populations. Our
+              approach combines actuarial science with community risk profiling
+              to deliver affordable and accessible coverage.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+       SECTION 04 — DEVELOPMENT CONTEXT
+       ========================================== -->
+    <section class="dev-context" id="context">
+      <div class="container">
+        <div class="dev-context__top">
+          <div class="reveal">
+            <div class="dev-context__stat">60%+</div>
+            <p class="dev-context__stat-label">
+              of vulnerable communities lack<br />climate-resilient water access
+            </p>
+          </div>
+          <div class="reveal reveal-delay-1">
+            <p class="dev-context__narrative">
+              Nigeria faces intersecting crises — from rising flood frequency
+              and water infrastructure collapse to governance fragility and
+              climate-driven displacement. These challenges demand not isolated
+              interventions, but integrated systems that address root causes
+              across policy, finance, and community action. SWED Initiative
+              works at this intersection, designing solutions that are
+              structurally sound, financially sustainable, and locally owned.
+            </p>
+          </div>
+        </div>
+        <div class="dev-context__strip-wrap reveal reveal-delay-2">
+          <div class="dev-context__strip" id="contextStrip">
+            <div
+              class="dev-context__strip-item"
+              data-caption="Flood impact on communities"
+            >
+              <img
+                src="images/impact.png"
+                alt="Flood impact on Nigerian communities"
+              />
+            </div>
+            <div
+              class="dev-context__strip-item"
+              data-caption="Rural water infrastructure"
+            >
+              <img src="images/water.png" alt="Rural water systems" />
+            </div>
+            <div
+              class="dev-context__strip-item"
+              data-caption="Environmental degradation"
+            >
+              <img src="images/climate.png" alt="Environmental impact" />
+            </div>
+            <div
+              class="dev-context__strip-item"
+              data-caption="Community resilience"
+            >
+              <img src="images/environment.png" alt="Community development" />
+            </div>
+            <div
+              class="dev-context__strip-item"
+              data-caption="Climate monitoring"
+            >
+              <img src="images/insurance.png" alt="Climate data systems" />
+            </div>
+          </div>
+          <button class="dev-context__scroll-hint" id="stripScrollBtn" aria-label="Scroll for more images">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+       SECTION 05 — FLAGSHIP PROGRAMS
+       ========================================== -->
+    <section class="programs" id="programs">
+      <div class="programs__header">
+        <p class="text-muted reveal">Our Programs</p>
+        <h2 class="h2 reveal reveal-delay-1">Flagship Initiatives</h2>
+      </div>
+
+      <div class="programs__scroller" id="programsScroller">
+        <!-- Slide 1: Full bg image with overlay (left-aligned) -->
+        <div class="programs__slide programs__slide--v1">
+          <div class="programs__slide-bg">
+            <img src="images/water.png" alt="Water and community resilience" />
+          </div>
+          <div class="programs__slide-content">
+            <p class="programs__slide-number">Program 01</p>
+            <h3 class="programs__slide-title">
+              Sustainable Water & Community Resilience
+            </h3>
+            <p class="programs__slide-desc">
+              End-to-end water security programs combining infrastructure
+              delivery, community governance structures, and long-term
+              maintenance systems — designed to withstand climate variability.
+            </p>
+          </div>
+        </div>
+
+        <!-- Slide 2: Split layout — image left, text right -->
+        <div class="programs__slide programs__slide--v2">
+          <div class="programs__slide-img">
+            <img src="images/esg.png" alt="ESG governance" />
+          </div>
+          <div class="programs__slide-content">
+            <p class="programs__slide-number">Program 02</p>
+            <h3 class="programs__slide-title">ESG & Sustainable Governance</h3>
+            <p class="programs__slide-desc">
+              Institutional capacity building for ESG compliance, governance
+              reform, and accountability frameworks — enabling organizations to
+              meet international sustainability standards while driving local
+              impact.
+            </p>
+          </div>
+        </div>
+
+        <!-- Slide 3: Centered with framed image -->
+        <div class="programs__slide programs__slide--v3">
+          <div class="programs__slide-img-framed">
+            <img src="images/finance.png" alt="Sustainable finance" />
+          </div>
+          <div class="programs__slide-content">
+            <p class="programs__slide-number">Program 03</p>
+            <h3 class="programs__slide-title">
+              Sustainable Finance & Climate Investment
+            </h3>
+            <p class="programs__slide-desc">
+              Structuring climate finance instruments, green bonds, and blended
+              capital solutions that channel investment into Nigeria's most
+              critical development priorities.
+            </p>
+          </div>
+        </div>
+
+        <!-- Slide 4: Dark background, right-aligned text -->
+        <div class="programs__slide programs__slide--v4">
+          <div class="programs__slide-content">
+            <p class="programs__slide-number">Program 04</p>
+            <h3 class="programs__slide-title">Climate Risk & Insurance</h3>
+            <p class="programs__slide-desc">
+              Pioneering climate risk insurance products for vulnerable
+              communities — combining satellite data, actuarial modeling, and
+              participatory risk assessment to create accessible financial
+              protection mechanisms.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="programs__nav" id="programsNav">
+        <button
+          class="programs__dot active"
+          data-slide="0"
+          aria-label="Go to program 1"
+        ></button>
+        <button
+          class="programs__dot"
+          data-slide="1"
+          aria-label="Go to program 2"
+        ></button>
+        <button
+          class="programs__dot"
+          data-slide="2"
+          aria-label="Go to program 3"
+        ></button>
+        <button
+          class="programs__dot"
+          data-slide="3"
+          aria-label="Go to program 4"
+        ></button>
+      </div>
+    </section>
+
+    <!-- ==========================================
+       SECTION 06 — GOVERNANCE & CREDIBILITY
+       ========================================== -->
+    <section class="governance" id="governance">
+      <div class="container">
+        <div class="reveal">
+          <h2 class="governance__title">
+            Governance, Accountability & Transparency
+          </h2>
+          <p class="governance__intro">
+            SWED Initiative is built on a foundation of institutional integrity.
+            Our governance framework ensures that every program is designed,
+            delivered, and measured against the highest standards of
+            accountability.
+          </p>
+        </div>
+        <ul class="governance__list reveal reveal-delay-1">
+          <li class="governance__list-item">
+            <span class="governance__list-number">01</span>
+            <div class="governance__list-content">
+              <h4>Board of Trustees</h4>
+              <p>
+                Independent oversight with expertise across climate science,
+                public finance, governance, and sustainable development.
+              </p>
+            </div>
+          </li>
+          <li class="governance__list-item">
+            <span class="governance__list-number">02</span>
+            <div class="governance__list-content">
+              <h4>Results-Based MEL Framework</h4>
+              <p>
+                Evidence-driven monitoring, evaluation, and learning systems
+                embedded across all programs and interventions.
+              </p>
+            </div>
+          </li>
+          <li class="governance__list-item">
+            <span class="governance__list-number">03</span>
+            <div class="governance__list-content">
+              <h4>Financial Controls & Audit Readiness</h4>
+              <p>
+                Robust financial management with annual audits, transparent
+                reporting, and donor compliance protocols.
+              </p>
+            </div>
+          </li>
+          <li class="governance__list-item">
+            <span class="governance__list-number">04</span>
+            <div class="governance__list-content">
+              <h4>Environmental & Social Safeguards</h4>
+              <p>
+                Systematically integrated safeguards ensuring programs do no
+                harm — aligned with international ESG standards and frameworks.
+              </p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==========================================
+       SECTION 07 — PARTNERS
+       ========================================== -->
+    <section class="partners" id="partners">
+      <div class="container">
+        <div class="partners__header reveal">
+          <h2>Partners & Stakeholders</h2>
+          <p class="partners__description">
+            We collaborate with governments, development finance institutions,
+            international agencies, and private sector partners to deliver
+            measurable development outcomes at scale.
+          </p>
+        </div>
+      </div>
+      <div class="partners__marquee reveal reveal-delay-1">
+        <div class="partners__track" id="partnersTrack">
+          <div class="partner-placeholder">Federal Government of Nigeria</div>
+          <div class="partner-placeholder">World Bank Group</div>
+          <div class="partner-placeholder">African Development Bank</div>
+          <div class="partner-placeholder">UNDP Nigeria</div>
+          <div class="partner-placeholder">GIZ</div>
+          <div class="partner-placeholder">USAID</div>
+          <div class="partner-placeholder">EU Delegation</div>
+          <div class="partner-placeholder">UNICEF Nigeria</div>
+          <div class="partner-placeholder">DFID</div>
+          <div class="partner-placeholder">Climate Finance Accelerator</div>
+          <!-- duplicated for seamless loop via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+       SECTION 08 — IMPACT NARRATIVE
+       ========================================== -->
+    <section class="impact" id="impact">
+      <div class="impact__bg">
+        <img
+          src="images/impact.png"
+          alt="Nigerian river system and communities"
+        />
+      </div>
+      <div class="impact__content reveal">
+        <blockquote class="impact__quote">
+          Integrated climate solutions require systems thinking.
+        </blockquote>
+        <p class="impact__body">
+          With over a decade of institutional experience, SWED Initiative has
+          delivered integrated development programs across water, environment,
+          climate, and governance — reaching vulnerable communities and shaping
+          policy at subnational and national levels across Nigeria.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==========================================
+       SECTION 09 — FINAL CTA
+       ========================================== -->
+    <section class="final-cta" id="contact">
+    <div class="final-cta__inner">
+      <div class="final-cta__left">
+        <h2 class="final-cta__title reveal">Join Us in Building a Climate-Resilient Nigeria</h2>
+        <p class="final-cta__subtitle reveal reveal-delay-1">
+          Partner, fund, or collaborate with SWED Initiative to drive measurable development outcomes across water, climate, and governance.
+        </p>
+        <div class="btn-group reveal reveal-delay-2">
+          <a href="#donate" class="btn btn-primary" id="donateBtn">Donate</a>
+          <a href="#partner" class="btn btn-secondary">Partner With Us</a>
+        </div>
+      </div>
+      <div class="final-cta__right reveal reveal-delay-1">
+        <h3 class="final-cta__newsletter-heading">Stay Informed</h3>
+        <p class="final-cta__newsletter-label">
+          Receive updates on our programs, impact reports, and partnership opportunities.
+        </p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Your email address" required aria-label="Email address">
+          <button type="submit">Subscribe</button>
+        </form>
+        <p class="final-cta__contact-line">
+          Or reach us directly at <a href="mailto:info@swedinitiative.org">info@swedinitiative.org</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+    <!-- ==========================================
+       FOOTER
+       ========================================== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__about">
+          <img src="images/logo.png" alt="SWED Initiative" class="footer__logo">
+          <p>
+            The Sustainable Water and Environment Development Initiative is a
+            Nigerian development institution working at the intersection of
+            climate resilience, water systems, ESG advisory, and sustainable
+            finance.
+          </p>
+        </div>
+        <div class="footer__nav">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#what-we-do">What We Do</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#governance">Governance</a></li>
+            <li><a href="#partners">Partners</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__contact">
+          <h4>Contact</h4>
+          <p>
+            Abuja, Nigeria<br />
+            info@swedinitiative.org<br />
+            +234 (0) 900 000 0000
+          </p>
+        </div>
+      </div>
+      <div class="footer__bottom container">
+        <p>&copy; 2026 SWED Initiative. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
